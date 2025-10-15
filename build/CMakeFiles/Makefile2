@@ -86,11 +86,11 @@ clean: app/clean
 # Directory level rules for directory app
 
 # Recursive "all" directory target.
-app/all: app/CMakeFiles/hello_world.dir/all
+app/all: app/CMakeFiles/reaction_timer.dir/all
 .PHONY : app/all
 
 # Recursive "codegen" directory target.
-app/codegen: app/CMakeFiles/hello_world.dir/codegen
+app/codegen: app/CMakeFiles/reaction_timer.dir/codegen
 .PHONY : app/codegen
 
 # Recursive "preinstall" directory target.
@@ -98,7 +98,7 @@ app/preinstall:
 .PHONY : app/preinstall
 
 # Recursive "clean" directory target.
-app/clean: app/CMakeFiles/hello_world.dir/clean
+app/clean: app/CMakeFiles/reaction_timer.dir/clean
 .PHONY : app/clean
 
 #=============================================================================
@@ -127,12 +127,12 @@ hal/clean: hal/CMakeFiles/hal.dir/clean
 hal/CMakeFiles/hal.dir/all:
 	$(MAKE) $(MAKESILENT) -f hal/CMakeFiles/hal.dir/build.make hal/CMakeFiles/hal.dir/depend
 	$(MAKE) $(MAKESILENT) -f hal/CMakeFiles/hal.dir/build.make hal/CMakeFiles/hal.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=1,2 "Built target hal"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=1,2,3 "Built target hal"
 .PHONY : hal/CMakeFiles/hal.dir/all
 
 # Build rule for subdir invocation for target.
 hal/CMakeFiles/hal.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles 3
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 hal/CMakeFiles/hal.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles 0
 .PHONY : hal/CMakeFiles/hal.dir/rule
@@ -144,7 +144,7 @@ hal: hal/CMakeFiles/hal.dir/rule
 # codegen rule for target.
 hal/CMakeFiles/hal.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f hal/CMakeFiles/hal.dir/build.make hal/CMakeFiles/hal.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=1,2 "Finished codegen for target hal"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target hal"
 .PHONY : hal/CMakeFiles/hal.dir/codegen
 
 # clean rule for target.
@@ -153,36 +153,36 @@ hal/CMakeFiles/hal.dir/clean:
 .PHONY : hal/CMakeFiles/hal.dir/clean
 
 #=============================================================================
-# Target rules for target app/CMakeFiles/hello_world.dir
+# Target rules for target app/CMakeFiles/reaction_timer.dir
 
 # All Build rule for target.
-app/CMakeFiles/hello_world.dir/all: hal/CMakeFiles/hal.dir/all
-	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/hello_world.dir/build.make app/CMakeFiles/hello_world.dir/depend
-	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/hello_world.dir/build.make app/CMakeFiles/hello_world.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=3,4,5,6 "Built target hello_world"
-.PHONY : app/CMakeFiles/hello_world.dir/all
+app/CMakeFiles/reaction_timer.dir/all: hal/CMakeFiles/hal.dir/all
+	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/reaction_timer.dir/build.make app/CMakeFiles/reaction_timer.dir/depend
+	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/reaction_timer.dir/build.make app/CMakeFiles/reaction_timer.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=4,5,6,7 "Built target reaction_timer"
+.PHONY : app/CMakeFiles/reaction_timer.dir/all
 
 # Build rule for subdir invocation for target.
-app/CMakeFiles/hello_world.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles 6
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 app/CMakeFiles/hello_world.dir/all
+app/CMakeFiles/reaction_timer.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles 7
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 app/CMakeFiles/reaction_timer.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles 0
-.PHONY : app/CMakeFiles/hello_world.dir/rule
+.PHONY : app/CMakeFiles/reaction_timer.dir/rule
 
 # Convenience name for target.
-hello_world: app/CMakeFiles/hello_world.dir/rule
-.PHONY : hello_world
+reaction_timer: app/CMakeFiles/reaction_timer.dir/rule
+.PHONY : reaction_timer
 
 # codegen rule for target.
-app/CMakeFiles/hello_world.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/hello_world.dir/build.make app/CMakeFiles/hello_world.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=3,4,5,6 "Finished codegen for target hello_world"
-.PHONY : app/CMakeFiles/hello_world.dir/codegen
+app/CMakeFiles/reaction_timer.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/reaction_timer.dir/build.make app/CMakeFiles/reaction_timer.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles --progress-num=4,5,6,7 "Finished codegen for target reaction_timer"
+.PHONY : app/CMakeFiles/reaction_timer.dir/codegen
 
 # clean rule for target.
-app/CMakeFiles/hello_world.dir/clean:
-	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/hello_world.dir/build.make app/CMakeFiles/hello_world.dir/clean
-.PHONY : app/CMakeFiles/hello_world.dir/clean
+app/CMakeFiles/reaction_timer.dir/clean:
+	$(MAKE) $(MAKESILENT) -f app/CMakeFiles/reaction_timer.dir/build.make app/CMakeFiles/reaction_timer.dir/clean
+.PHONY : app/CMakeFiles/reaction_timer.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

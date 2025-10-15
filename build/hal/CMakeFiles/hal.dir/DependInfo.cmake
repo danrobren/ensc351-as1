@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/dan/ensc351/work/as1/ensc351-as1/hal/src/adc.c" "hal/CMakeFiles/hal.dir/src/adc.c.o" "gcc" "hal/CMakeFiles/hal.dir/src/adc.c.o.d"
   "/home/dan/ensc351/work/as1/ensc351-as1/hal/src/button.c" "hal/CMakeFiles/hal.dir/src/button.c.o" "gcc" "hal/CMakeFiles/hal.dir/src/button.c.o.d"
   )
 

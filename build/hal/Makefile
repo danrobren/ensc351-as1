@@ -130,6 +130,30 @@ hal/fast:
 	cd /home/dan/ensc351/work/as1/ensc351-as1/build && $(MAKE) $(MAKESILENT) -f hal/CMakeFiles/hal.dir/build.make hal/CMakeFiles/hal.dir/build
 .PHONY : hal/fast
 
+src/adc.o: src/adc.c.o
+.PHONY : src/adc.o
+
+# target to build an object file
+src/adc.c.o:
+	cd /home/dan/ensc351/work/as1/ensc351-as1/build && $(MAKE) $(MAKESILENT) -f hal/CMakeFiles/hal.dir/build.make hal/CMakeFiles/hal.dir/src/adc.c.o
+.PHONY : src/adc.c.o
+
+src/adc.i: src/adc.c.i
+.PHONY : src/adc.i
+
+# target to preprocess a source file
+src/adc.c.i:
+	cd /home/dan/ensc351/work/as1/ensc351-as1/build && $(MAKE) $(MAKESILENT) -f hal/CMakeFiles/hal.dir/build.make hal/CMakeFiles/hal.dir/src/adc.c.i
+.PHONY : src/adc.c.i
+
+src/adc.s: src/adc.c.s
+.PHONY : src/adc.s
+
+# target to generate assembly for a file
+src/adc.c.s:
+	cd /home/dan/ensc351/work/as1/ensc351-as1/build && $(MAKE) $(MAKESILENT) -f hal/CMakeFiles/hal.dir/build.make hal/CMakeFiles/hal.dir/src/adc.c.s
+.PHONY : src/adc.c.s
+
 src/button.o: src/button.c.o
 .PHONY : src/button.o
 
@@ -163,6 +187,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... hal"
+	@echo "... src/adc.o"
+	@echo "... src/adc.i"
+	@echo "... src/adc.s"
 	@echo "... src/button.o"
 	@echo "... src/button.i"
 	@echo "... src/button.s"
