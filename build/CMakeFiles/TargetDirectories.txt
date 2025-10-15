@@ -1,0 +1,8 @@
+/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles/edit_cache.dir
+/home/dan/ensc351/work/as1/ensc351-as1/build/CMakeFiles/rebuild_cache.dir
+/home/dan/ensc351/work/as1/ensc351-as1/build/hal/CMakeFiles/hal.dir
+/home/dan/ensc351/work/as1/ensc351-as1/build/hal/CMakeFiles/edit_cache.dir
+/home/dan/ensc351/work/as1/ensc351-as1/build/hal/CMakeFiles/rebuild_cache.dir
+/home/dan/ensc351/work/as1/ensc351-as1/build/app/CMakeFiles/hello_world.dir
+/home/dan/ensc351/work/as1/ensc351-as1/build/app/CMakeFiles/edit_cache.dir
+/home/dan/ensc351/work/as1/ensc351-as1/build/app/CMakeFiles/rebuild_cache.dir
